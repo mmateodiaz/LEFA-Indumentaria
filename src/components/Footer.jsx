@@ -43,29 +43,30 @@ export default function Footer() {
           </ul>
         </div>
 
-        <div>
-          <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-blue-400">Canales Oficiales</h4>
-          <div className="flex flex-col gap-3">
-            <a 
-              href="https://wa.me/5493543609577?text=Hola%20LEFA,%20quiero%20consultar%20por%20indumentaria." 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-green-600 hover:bg-green-500 text-white text-xs font-bold px-4 py-3 rounded-xl transition-colors shadow-md"
-            >
-              <MessageCircle className="w-4 h-4" />
-              <span>Escribir por WhatsApp</span>
-            </a>
-            <a 
-              href="https://www.instagram.com/lefaindumentaria" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-gradient-to-r from-purple-600 to-pink-600 hover:opacity-90 text-white text-xs font-bold px-4 py-3 rounded-xl transition-opacity shadow-sm"
-            >
-              <ExternalLink className="w-4 h-4" />
-              <span>Seguinos en Instagram</span>
-            </a>
-          </div>
-        </div>
+        <div className="footer-col">
+  <h4>CANALES OFICIALES</h4>
+  <div className="canales-logos">
+    <a
+      href="https://wa.me/5493543609577?text=Hola%20LEFA!%20Quisiera%20hacer%20una%20consulta."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Escribir por WhatsApp"
+      className="canal-logo-link whatsapp"
+    >
+      <img src="/Whatsapp.png" alt="WhatsApp LEFA" />
+    </a>
+
+    <a
+      href="https://www.instagram.com/TU_USUARIO_INSTAGRAM/"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Seguinos en Instagram"
+      className="canal-logo-link instagram"
+    >
+      <img src="/Intagram.webp" alt="Instagram LEFA" />
+    </a>
+  </div>
+</div>
 
       </div>
 

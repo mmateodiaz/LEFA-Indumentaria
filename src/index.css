@@ -1,1 +1,35 @@
 @import "tailwindcss";
+.canales-logos {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.canal-logo-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.canal-logo-link img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  filter: brightness(0) invert(1); /* Pasa los logos negros a blanco */
+}
+
+.canal-logo-link.whatsapp:hover {
+  background: #25D366;
+  transform: translateY(-3px);
+}
+
+.canal-logo-link.instagram:hover {
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  transform: translateY(-3px);
+}
