@@ -25,11 +25,10 @@ export default function Navbar() {
           </span>
         </div>
 
-        {/* Links de navegación desktop */}
+        {/* Links de navegación desktop (sin Clubes y Equipos) */}
         <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-gray-700">
           <a href="#" className="hover:text-blue-600 transition-colors">Inicio</a>
           <a href="#quienes-somos" className="hover:text-blue-600 transition-colors">Quiénes Somos</a>
-          <a href="#clubes" className="hover:text-blue-600 transition-colors">Clubes y Equipos</a>
           <a href="#presupuesto" className="hover:text-blue-600 transition-colors">Presupuesto</a>
           <a href="#contacto" className="hover:text-blue-600 transition-colors">Contacto</a>
         </nav>
@@ -58,7 +57,6 @@ export default function Navbar() {
         <div className="md:hidden bg-white border-b border-gray-200 px-4 pt-2 pb-6 space-y-3 shadow-lg">
           <a href="#" onClick={() => setIsOpen(false)} className="block py-2 text-gray-800 font-medium">Inicio</a>
           <a href="#quienes-somos" onClick={() => setIsOpen(false)} className="block py-2 text-gray-800 font-medium">Quiénes Somos</a>
-          <a href="#clubes" onClick={() => setIsOpen(false)} className="block py-2 text-gray-800 font-medium">Clubes y Equipos</a>
           <a href="#presupuesto" onClick={() => setIsOpen(false)} className="block py-2 text-gray-800 font-medium">Presupuesto</a>
           <a href="#contacto" onClick={() => setIsOpen(false)} className="block py-2 text-gray-800 font-medium">Contacto</a>
         </div>

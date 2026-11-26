@@ -61,10 +61,9 @@ export default function Hero() {
 
       {/* Contenido Central del Hero */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 flex flex-col items-start justify-center flex-grow w-full">
-        <span className="bg-blue-600 text-white text-xs font-bold tracking-widest uppercase px-3 py-1.5 rounded mb-4">
+        <span className="font-mono text-[11px] font-bold tracking-[0.18em] uppercase px-3.5 py-1.5 rounded-md mb-4 bg-gray-950/75 text-blue-400 border border-blue-500/40 border-l-4 border-l-blue-500 backdrop-blur-sm">
           Indumentaria deportiva para clubes y equipos
         </span>
-        
         <h1 className="text-4xl sm:text-6xl font-black tracking-tight max-w-2xl mb-8 leading-none uppercase">
           Vestimos a tu plantel <span className="text-blue-500">con identidad</span>
         </h1>
