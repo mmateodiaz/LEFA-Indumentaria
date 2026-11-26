@@ -1,5 +1,5 @@
 import React from 'react';
-import { Phone, Mail, MapPin, ExternalLink, MessageCircle } from 'lucide-react';
+import { Phone, Mail, MapPin } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -20,7 +20,7 @@ export default function Footer() {
           <ul className="space-y-2 text-xs text-gray-300">
             <li><a href="#" className="hover:text-white">Inicio</a></li>
             <li><a href="#quienes-somos" className="hover:text-white">Quiénes Somos</a></li>
-            <li><a href="#clubes" className="hover:text-white">Clubes y Equipos</a></li>
+            <li><a href="#como-pedir" className="hover:text-white">¿Cómo hacer tu pedido?</a></li>
             <li><a href="#presupuesto" className="hover:text-white">Simulador de Presupuesto</a></li>
           </ul>
         </div>
@@ -43,30 +43,38 @@ export default function Footer() {
           </ul>
         </div>
 
-        <div className="footer-col">
-  <h4>CANALES OFICIALES</h4>
-  <div className="canales-logos">
-    <a
-  href="https://wa.me/5493543609577?text=Hola%20LEFA!%20Quisiera%20hacer%20una%20consulta."
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label="Escribir por WhatsApp"
-  className="canal-logo-link whatsapp"
->
-  <span className="icono-mascara icono-whatsapp" aria-hidden="true" />
-</a>
+        <div>
+          <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-blue-400">Canales Oficiales</h4>
+          <div className="flex items-center gap-4">
+            <a 
+              href="https://wa.me/5493543609577?text=Hola%20LEFA,%20quiero%20consultar%20por%20indumentaria." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              title="WhatsApp LEFA"
+              className="w-12 h-12 rounded-2xl overflow-hidden bg-white p-1 shadow-md hover:scale-105 transition-transform flex items-center justify-center"
+            >
+              <img 
+                src="/Logowsp.webp" 
+                alt="WhatsApp" 
+                className="w-full h-full object-contain rounded-xl"
+              />
+            </a>
 
-    <a
-      href="https://www.instagram.com/TU_USUARIO_INSTAGRAM/"
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label="Seguinos en Instagram"
-      className="canal-logo-link instagram"
-    >
-      <img src="/Intagram.webp" alt="Instagram LEFA" />
-    </a>
-  </div>
-</div>
+            <a 
+              href="https://www.instagram.com/lefaindumentaria" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              title="Instagram @lefaindumentaria"
+              className="w-12 h-12 rounded-2xl overflow-hidden shadow-md hover:scale-105 transition-transform flex items-center justify-center"
+            >
+              <img 
+                src="/Logoig.jpeg" 
+                alt="Instagram" 
+                className="w-full h-full object-cover"
+              />
+            </a>
+          </div>
+        </div>
 
       </div>
 
