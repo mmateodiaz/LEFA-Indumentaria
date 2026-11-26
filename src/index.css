@@ -17,13 +17,29 @@
   transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
-.canal-logo-link img {
+.canal-logo-link .icono-mascara {
+  display: block;
   width: 26px;
   height: 26px;
-  object-fit: contain;
-  filter: brightness(0) invert(1); /* Pasa los logos negros a blanco */
+  background-color: #ffffff;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  transition: background-color 0.2s ease;
 }
 
+.canal-logo-link .icono-whatsapp {
+  -webkit-mask-image: url("/Whatsapp.png");
+  mask-image: url("/Whatsapp.png");
+}
+
+.canal-logo-link .icono-instagram {
+  -webkit-mask-image: url("/Intagram.webp");
+  mask-image: url("/Intagram.webp");
+}
 .canal-logo-link.whatsapp:hover {
   background: #25D366;
   transform: translateY(-3px);

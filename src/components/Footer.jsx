@@ -47,14 +47,14 @@ export default function Footer() {
   <h4>CANALES OFICIALES</h4>
   <div className="canales-logos">
     <a
-      href="https://wa.me/5493543609577?text=Hola%20LEFA!%20Quisiera%20hacer%20una%20consulta."
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label="Escribir por WhatsApp"
-      className="canal-logo-link whatsapp"
-    >
-      <img src="/Whatsapp.png" alt="WhatsApp LEFA" />
-    </a>
+  href="https://wa.me/5493543609577?text=Hola%20LEFA!%20Quisiera%20hacer%20una%20consulta."
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Escribir por WhatsApp"
+  className="canal-logo-link whatsapp"
+>
+  <span className="icono-mascara icono-whatsapp" aria-hidden="true" />
+</a>
 
     <a
       href="https://www.instagram.com/TU_USUARIO_INSTAGRAM/"
