@@ -7,6 +7,8 @@ import Footer from './components/Footer';
 import ScrollAnimation from './components/ScrollAnimation';
 import LineGalleryModal from './components/LineGalleryModal';
 import { ExternalLink, Images } from 'lucide-react';
+import KitPrototype from './components/KitPrototype';
+
 
 const prendas = [
   {
@@ -134,6 +136,11 @@ export default function App() {
         {/* Sección Como Hacer tu Pedido */}
         <ScrollAnimation>
           <HowToOrder />
+        </ScrollAnimation>
+
+        {/* Prototipo Interactivo de Conjunto */}
+        <ScrollAnimation>
+          <KitPrototype />
         </ScrollAnimation>
 
         {/* Simulador de Presupuesto */}
