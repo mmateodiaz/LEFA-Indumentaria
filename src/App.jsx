@@ -7,7 +7,7 @@ import Footer from './components/Footer';
 import ScrollAnimation from './components/ScrollAnimation';
 import LineGalleryModal from './components/LineGalleryModal';
 import { ExternalLink, Images } from 'lucide-react';
-import KitPrototype from './components/KitPrototype';
+
 
 
 const prendas = [
