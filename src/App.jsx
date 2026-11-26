@@ -138,10 +138,8 @@ export default function App() {
           <HowToOrder />
         </ScrollAnimation>
 
-        {/* Prototipo Interactivo de Conjunto */}
-        <ScrollAnimation>
-          <KitPrototype />
-        </ScrollAnimation>
+        
+        
 
         {/* Simulador de Presupuesto */}
         <ScrollAnimation>
