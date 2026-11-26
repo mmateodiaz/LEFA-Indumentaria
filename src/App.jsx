@@ -14,6 +14,7 @@ const prendas = [
     descripcion: 'Camisetas y shorts personalizados con los colores y escudos de tu institución.',
     imagen: '/EquipoFutbol.png',
     alt: 'Juegos de fútbol',
+    direction: 'left',
   },
   {
     badge: 'Térmicos y Abrigo',
@@ -21,6 +22,7 @@ const prendas = [
     descripcion: 'Buzos, camperas y conjuntos térmicos afrizados para proteger al plantel en los días fríos.',
     imagen: '/EquipoInvierno.png',
     alt: 'Equipos de invierno',
+    direction: 'right',
   },
   {
     badge: 'Staff y Dirigentes',
@@ -28,6 +30,7 @@ const prendas = [
     descripcion: 'Chombas y prendas formales para cuerpo técnico, dirigentes y presentación.',
     imagen: '/RopaInstitucional.png',
     alt: 'Ropa institucional',
+    direction: 'left',
   },
   {
     badge: 'Casual y Relax',
@@ -35,6 +38,7 @@ const prendas = [
     descripcion: 'Indumentaria cómoda y casual diseñada especialmente para momentos fuera de la cancha.',
     imagen: '/TercerTiempo.png',
     alt: 'Equipos de 3er tiempo',
+    direction: 'right',
   },
 ];
 
@@ -46,8 +50,8 @@ export default function App() {
       <main>
         <Hero />
 
-        {/* Sección Quiénes Somos y las 4 Prendas con aparición escalonada */}
-        <section id="quienes-somos" className="py-24 bg-white">
+        {/* Sección Quiénes Somos y las 4 Prendas */}
+        <section id="quienes-somos" className="py-24 bg-white overflow-x-hidden">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             
             {/* Texto institucional */}
@@ -77,10 +81,14 @@ export default function App() {
               </div>
             </ScrollAnimation>
 
-            {/* Los 4 Grandes Cuadros apareciendo de a poco */}
+            {/* Los 4 Grandes Cuadros entrando desde los costados */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pt-8 border-t border-gray-100">
               {prendas.map((prenda, index) => (
-                <ScrollAnimation key={prenda.titulo} delay={index * 150}>
+                <ScrollAnimation
+                  key={prenda.titulo}
+                  delay={index * 220}
+                  direction={prenda.direction}
+                >
                   <a 
                     href="#presupuesto"
                     className="group relative h-96 rounded-3xl overflow-hidden shadow-lg flex flex-col justify-end p-6 border border-white/10 transition-transform duration-300 hover:-translate-y-2"
